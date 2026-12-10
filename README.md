@@ -2,6 +2,8 @@
 
 Full-stack **Model Context Protocol (MCP)** server with interactive **MCP Apps (`mcp-use` views)**, **Supabase Auth OAuth 2.1 + Dynamic Client Registration**, **self-hosted HTML Sign-In & Consent UI**, and **Postgres Row Level Security (RLS)** — deployed **100% on Supabase** via **Supabase Compute** (no external hosting, no custom domain required).
 
+The same example built with [Skybridge](https://github.com/alpic-ai/skybridge) lives in [`skybridge/`](./skybridge/README.md).
+
 ## Endpoints (Once Deployed)
 
 Replace `<project-ref>` with your Supabase project reference:

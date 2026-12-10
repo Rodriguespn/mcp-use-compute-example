@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.skybridge/
+.vercel/
+tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example

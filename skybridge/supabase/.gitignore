@@ -1,0 +1,3 @@
+# Supabase CLI local/temp state
+.temp/
+.branches/
