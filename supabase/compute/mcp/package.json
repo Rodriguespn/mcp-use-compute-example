@@ -1,0 +1,29 @@
+{
+  "name": "supabase-compute-mcp-use",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "mcp-use v2 server with MCP Apps views and Supabase OAuth 2.1 + consent UI running on Supabase Compute.",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "scripts": {
+    "dev": "mcp-use dev",
+    "build": "mcp-use build --inline",
+    "start": "mcp-use start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.104.0",
+    "mcp-use": "2.13.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.0",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

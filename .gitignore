@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.mcp-use/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Supabase CLI local/temp state
+supabase/.temp/
+supabase/.branches/
+
+# OS & editor files
+.DS_Store
+*.log
