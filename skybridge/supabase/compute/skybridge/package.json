@@ -1,0 +1,39 @@
+{
+  "name": "supabase-compute-skybridge",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skybridge MCP App with Supabase OAuth 2.1, a self-hosted consent UI, and Postgres RLS, running on Supabase Compute.",
+  "engines": {
+    "node": ">=22.23.1"
+  },
+  "scripts": {
+    "dev": "skybridge dev",
+    "build": "skybridge build",
+    "start": "skybridge start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "2.1.2",
+    "@supabase/supabase-js": "2.104.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "skybridge": "2.1.2",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@skybridge/devtools": "2.1.2",
+    "@skybridge/vite-plugin": "2.1.2",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/express": "5.0.6",
+    "@types/node": "22.20.0",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "nodemon": "3.1.14",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "8.4.2"
+  }
+}
